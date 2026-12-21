@@ -2,7 +2,7 @@
  A beautiful and easy-to-use Minecraft server manager built with Python and GTK4/libadwaita.
 
 > [!WARNING]
-> This code is being rewritten in c++, [rust-version](https://github.com/mhashirshahzad/grassy-qt)
+> This code is being rewritten in c++, [c++-version](https://github.com/mhashirshahzad/grassy-qt)
 > This is the original code.
 
 <p align="center">
